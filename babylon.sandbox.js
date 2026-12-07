@@ -6,7 +6,7 @@
     var s = document.createElement("script");
     s.type = "module";
     s.crossOrigin = "";
-    s.src = "./assets/index-eaY9oOxv.js";
+    s.src = "./assets/index-BIecwW_B.js";
     document.head.appendChild(s);
     // Register BABYLON.Sandbox.Show shim for the CDN bootstrap (index.js)
     var B = window.BABYLON || (window.BABYLON = {});
